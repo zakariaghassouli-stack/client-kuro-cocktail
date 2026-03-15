@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KURO — Cocktails Signature | Montréal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Curseur custom -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-jp">黒</span>
+      <span class="logo-en">KURO</span>
+    </div>
+    <div class="nav-links">
+      <a href="#concept">Concept</a>
+      <a href="#cocktails">Cocktails</a>
+      <a href="#reservation" class="nav-cta">Réserver</a>
+    </div>
+  </nav>
+
+  <!-- Hero scroll-driven -->
+  <section class="hero" id="hero">
+    <div class="hero-canvas-wrap">
+      <canvas id="cocktail-canvas"></canvas>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content" id="hero-content">
+      <p class="hero-kana">カクテル</p>
+      <h1 class="hero-title">
+        <span class="line">L'art</span>
+        <span class="line italic">du cocktail.</span>
+      </h1>
+      <p class="hero-sub">Créations signature inspirées du Japon. Montréal.</p>
+      <a href="#reservation" class="btn-primary">Réserver une table</a>
+    </div>
+    <div class="hero-scroll-cue">
+      <span>Défiler</span>
+      <div class="cue-line"></div>
+    </div>
+  </section>
+
+  <!-- Tagline strip -->
+  <div class="tagline-strip">
+    <div class="tagline-track">
+      <span>COCKTAILS · OMAKASE · SIGNATURE · MONTRÉAL · KURO · 黒 · COCKTAILS · OMAKASE · SIGNATURE · MONTRÉAL · KURO · 黒 ·&nbsp;</span>
+      <span aria-hidden="true">COCKTAILS · OMAKASE · SIGNATURE · MONTRÉAL · KURO · 黒 · COCKTAILS · OMAKASE · SIGNATURE · MONTRÉAL · KURO · 黒 ·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- Concept -->
+  <section class="concept" id="concept">
+    <div class="concept-inner">
+      <div class="concept-label">概念</div>
+      <h2 class="concept-title">Chaque verre,<br><em>une cérémonie.</em></h2>
+      <p class="concept-text">
+        Nos bartenders composent chaque cocktail comme un chef omakase — avec précision, saisonnalité et intention.
+        Des ingrédients japonais rares rencontrent les spiritueux du monde entier.
+      </p>
+    </div>
+    <div class="concept-stats">
+      <div class="stat">
+        <span class="stat-num">12</span>
+        <span class="stat-label">Créations signature</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">4</span>
+        <span class="stat-label">Saisons par an</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">∞</span>
+        <span class="stat-label">Expériences uniques</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cocktails features (scroll-reveal) -->
+  <section class="features" id="cocktails">
+
+    <div class="feature" data-reveal>
+      <div class="feature-num">01</div>
+      <div class="feature-content">
+        <h3>Matériaux rares</h3>
+        <p>Yuzu frais, shiso, sansho, whisky japonais, saké artisanal. Des ingrédients introuvables ailleurs à Montréal.</p>
+      </div>
+    </div>
+
+    <div class="feature" data-reveal>
+      <div class="feature-num">02</div>
+      <div class="feature-content">
+        <h3>Technique omakase</h3>
+        <p>Laissez-vous guider. Notre bartender crée pour vous selon la saison, votre humeur, votre palais.</p>
+      </div>
+    </div>
+
+    <div class="feature" data-reveal>
+      <div class="feature-num">03</div>
+      <div class="feature-content">
+        <h3>Menu évolutif</h3>
+        <p>Le menu change chaque saison. Ce que vous buvez ce soir n'existera peut-être plus demain.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Réservation CTA -->
+  <section class="reservation" id="reservation">
+    <div class="reservation-inner">
+      <p class="res-kana">予約</p>
+      <h2 class="res-title">Réservez<br>votre expérience.</h2>
+      <p class="res-sub">Tables limitées. Service au comptoir disponible sans réservation.</p>
+      <a href="mailto:reservations@kuromontreal.com" class="btn-primary btn-large">Réserver maintenant</a>
+      <p class="res-note">Ou appelez le <a href="tel:+15141234567">(514) 123-4567</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <span class="logo-jp">黒</span>
+      <span class="logo-en">KURO</span>
+    </div>
+    <p class="footer-addr">1234 Rue Saint-Laurent, Montréal, QC</p>
+    <p class="footer-copy">© 2025 KURO Montréal. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
